@@ -1,0 +1,21 @@
+[package]
+name = "sigmaos-openssh"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SSH server and client for SigmaOS — secure remote access and file transfer"
+
+[lib]
+name = "sigmaos_openssh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ssh"
+path = "src/bin/ssh.rs"
+
+[[bin]]
+name = "sshd"
+path = "src/bin/sshd.rs"
+
+[dev-dependencies]
+tempfile = "3"

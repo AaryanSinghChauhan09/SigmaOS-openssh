@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-openssh"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "SSH server and client for SigmaOS — secure remote access and file transfer"
+upstream = []
+
+[contract]
+provides = ["ssh", "sshd", "scp", "sftp", "sigmaos-openssh"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "key-based auth + SSH-2 protocol implementation"

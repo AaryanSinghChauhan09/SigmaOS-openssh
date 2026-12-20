@@ -19,6 +19,12 @@ cargo fmt --check
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
 - NO DEMO & NO STUB — real working code only.
 
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-openssh-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
+- Also load `~/.agents/skills/sigmaos-universal-component-maintenance/SKILL.md` (universal rules for all SigmaOS repos).
+- Also load `~/.agents/skills/sigmaos-engineering-principles-extended/SKILL.md` (domain-specific rules).
+
 ## Component notes
 
 - `openssh`-compatible SSH client and server: SSH-2 protocol, key exchange,

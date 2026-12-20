@@ -1,45 +1,46 @@
 # SigmaOS-openssh
 
-SSH server and client for SigmaOS — secure remote access and file transfer.
+SSH client and server components for SigmaOS — **protocol-state
+scaffold**, not a wire-compatible OpenSSH implementation.
 
-## Overview
+- **Category:** System
+- **Language:** Rust
+- **Provides:** `ssh`, `sshd`
 
-`SigmaOS-openssh` is a SigmaOS component repository. It provides an
-`openssh`-compatible SSH client and server: SSH-2 protocol, key exchange,
-user authentication (password + public key), encrypted channels, port
-forwarding, SFTP subsystem, and `sshd` daemon.
+## Current state
 
-It follows the fleet-wide engineering principles: single responsibility,
-fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity only.
+The crate models the SSH-2 session lifecycle — `SshSession` tracks
+state (`NewKeys` → `Authenticated`), negotiated algorithm enums
+(`Cipher`, `KexAlgorithm`, `MacAlgorithm`, `HostKeyAlgorithm`),
+channels, and auth results — and ships two binaries:
 
-## Build
+- `ssh [opts] <user@>host [command]` — `-p` port, `-l` user, `-v`,
+  `-N`, `-L` (parsed but **not implemented** in this MVP), `-V`.
+  `connect()` opens a real TCP stream, then `kex_exchange()` only sets
+  the negotiated-algorithm fields and `authenticate()` auto-succeeds
+  when `pubkey_auth` is configured. `exec()` returns a simulated
+  `executed: <cmd>` string — **no SSH packets are exchanged**.
+- `sshd [opts]` — `-d` debug, `-p` port, `-f` config, `-T` config test,
+  `-V`. `Sshd::listen()` accepts TCP connections and tracks sessions.
+
+There are no `scp`/`sftp` binaries (the earlier README's usage examples
+were aspirational). Real crypto (AES-CTR/ChaCha20-Poly1305, ECDH,
+Ed25519 host keys) and the wire protocol are the next milestones —
+see `STATUS.md`/`COMPONENT.toml` for maturity.
+
+## Build & Test
 
 ```sh
-cargo build --release
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
-## Usage
-
-```sh
-# Connect to a remote host
-ssh user@remote-host
-
-# Run a command on a remote host
-ssh user@remote-host "systemctl status sshd"
-
-# Start the SSH daemon
-sshd
-
-# Secure copy
-scp local-file user@remote-host:/remote/path
-```
-
-## Component Contract
-
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-pam](https://github.com/AaryanSinghChauhan09/SigmaOS-pam) — authentication modules
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers

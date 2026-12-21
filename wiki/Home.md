@@ -4,7 +4,7 @@ SSH server and client for SigmaOS — secure remote access and file transfer.
 
 ## Overview
 
-`SigmaOS-openssh` is a SigmaOS component repository. It provides an
+`SigmaOS-openssh` — SSH server and client for SigmaOS — secure remote access and file transfer. It provides an
 `openssh`-compatible SSH client and server: SSH-2 protocol, key exchange,
 user authentication (password + public key), encrypted channels, port
 forwarding, SFTP subsystem, and `sshd` daemon.

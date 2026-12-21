@@ -1,6 +1,6 @@
 # SigmaOS-openssh Component Wiki
 
-SSH server and client for SigmaOS — secure remote access and file transfer.
+SSH server and client for SigmaOS — secure remote access and file transfer
 
 ## Overview
 

@@ -11,14 +11,14 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~837 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): correct scope — protocol-state scaffold, not OpenSSH (2026-12-20)
+- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** (no origin)
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
+- **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** ssh, sshd, scp, sftp, sigmaos-openssh
 - **Depends on:** —

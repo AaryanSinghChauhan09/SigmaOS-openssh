@@ -42,5 +42,5 @@ Part of the SigmaOS multi-repository component ecosystem.
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-pam](https://github.com/AaryanSinghChauhan09/SigmaOS-pam) — authentication modules
+- [SigmaOS-pam](https://github.com/AaryanSinghChauhan09/SigmaOS-security) — authentication modules
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers

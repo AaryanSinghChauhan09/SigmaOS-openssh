@@ -20,4 +20,4 @@ See `COMPONENT.toml` for the machine-readable contract (`provides`,
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
-- [SigmaOS-pam](https://github.com/AaryanSinghChauhan09/SigmaOS-pam) — authentication modules
+- [SigmaOS-pam](https://github.com/AaryanSinghChauhan09/SigmaOS-security) — authentication modules

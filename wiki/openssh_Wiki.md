@@ -6,7 +6,7 @@ SSH server and client for SigmaOS — secure remote access and file transfer
 
 SigmaOS-openssh is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `ssh` `sshd` `scp` `sftp` `sigmaos-openssh`
+**Provides:** `ssh`, `sshd`, `scp`, `sftp`, `sigmaos-openssh`
 
 **Depends on:** (none)
 

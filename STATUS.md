@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  ssh  sshd  scp  sftp  sigmaos-openssh
+- Provides:  `ssh`, `sshd`, `scp`, `sftp`, `sigmaos-openssh`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

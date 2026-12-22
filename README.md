@@ -5,7 +5,7 @@ scaffold**, not a wire-compatible OpenSSH implementation.
 
 - **Category:** System
 - **Language:** Rust
-- **Provides:** `ssh`, `sshd`
+- **Provides:** `ssh`, `sshd`, `scp`, `sftp`, `sigmaos-openssh`
 
 ## Current state
 

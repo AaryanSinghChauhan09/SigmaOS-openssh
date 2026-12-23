@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "SSH server and client for SigmaOS — secure remote access and file transfer"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]

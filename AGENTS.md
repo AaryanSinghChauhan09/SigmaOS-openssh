@@ -47,3 +47,4 @@ cargo fmt --check
 - CLI: `ssh <host> [command]`, `sshd [-d] [-p <port>]`, `scp`, `sftp`.
 - Secure defaults: password auth disabled by default, root login disabled,
   only Ed25519/ECDSA host keys, no empty passwords.
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.

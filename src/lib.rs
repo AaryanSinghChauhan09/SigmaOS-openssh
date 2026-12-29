@@ -575,8 +575,10 @@ mod tests {
     fn forward_local_disabled() {
         // Arrange
         let client = SshClient::new();
-        let mut config = SshConfig::default();
-        config.allow_tcp_forwarding = false;
+        let config = SshConfig {
+            allow_tcp_forwarding: false,
+            ..SshConfig::default()
+        };
         let client = SshClient { config, ..client };
 
         // Act

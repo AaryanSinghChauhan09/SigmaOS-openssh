@@ -91,7 +91,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SSH server and client for SigmaOS — secure remote access and file transfer
- SSH server and client for SigmaOS — secure remote access and file transfer
+ SigmaOS component: SSH server and client for SigmaOS — secure remote access and file transfer
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

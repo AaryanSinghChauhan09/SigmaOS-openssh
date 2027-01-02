@@ -1,6 +1,7 @@
 ## SigmaOS-openssh
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-openssh — Development Plan
 - [openssh_Wiki](openssh_Wiki.md) — SigmaOS-openssh Component Wiki
 
 ## Fleet
